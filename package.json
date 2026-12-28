@@ -29,12 +29,12 @@
     "check": "npm run typecheck && npm run lint && npm run check-secrets && npm test"
   },
   "dependencies": {
-    "discord.js": "14.28.1"
+    "discord.js": "14.29.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.10",
+    "@biomejs/biome": "2.6.12",
     "@types/node": "24.19.5",
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "vitest": "5.1.2"
   }
 }
